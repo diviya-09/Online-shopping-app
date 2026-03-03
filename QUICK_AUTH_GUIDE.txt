@@ -1,0 +1,48 @@
+📋 JUNU'S WORLD - QUICK START GUIDE
+
+🔐 LOGIN TEST CREDENTIALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Email:    demo@junusworld.com
+Password: demo123
+
+Email:    test@junusworld.com
+Password: demo123
+
+Or create a new account on the Register page!
+
+🌐 URLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Home:      http://localhost:3000
+Login:     http://localhost:3000/login
+Register:  http://localhost:3000/register
+Products:  http://localhost:3000/products
+Cart:      http://localhost:3000/cart
+Wishlist:  http://localhost:3000/wishlist
+Orders:    http://localhost:3000/orders
+
+✨ WHAT'S NEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Demo Authentication (No MongoDB needed!)
+✅ In-Memory User Storage
+✅ Complete Login/Register Flow
+✅ Session Management
+✅ Built-in Product Images (SVG)
+✅ Junu's World Branding
+✅ Fully Responsive Design
+
+⚠️ IMPORTANT NOTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Demo data resets on server restart
+• For production, migrate to Firebase or MongoDB
+• Currently using in-memory storage
+• Perfect for testing and development!
+
+🚀 NEXT STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Try logging in with demo credentials
+2. Create a new account
+3. Browse products with built-in images
+4. Test cart and wishlist features
+5. When ready: Migrate to Firebase or MongoDB
+
+Need help? Check DEMO_AUTH.md for detailed documentation!

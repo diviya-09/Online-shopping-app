@@ -1,0 +1,364 @@
+
+╔════════════════════════════════════════════════════════════════════╗
+║                   🎯 JUNU'S WORLD SITE MAP 🎯                    ║
+╚════════════════════════════════════════════════════════════════════╝
+
+🌐 WEBSITE STRUCTURE
+════════════════════════════════════════════════════════════════════
+
+http://localhost:3001/
+│
+├── 🏠 HOME PAGE
+│   ├── Hero Banner Section
+│   ├── Featured Collection (6 Products)
+│   ├── Shop by Category (4 Categories)
+│   └── Features Section (3 Features)
+│
+├── 🛍️ PRODUCTS PAGE (/products)
+│   ├── Product Grid (Responsive: 1-4 columns)
+│   ├── Search Bar
+│   ├── Category Filters
+│   ├── Brand Filters
+│   ├── Price Filters
+│   └── Sort Options
+│
+├── 📦 PRODUCT DETAIL (/products/[id])
+│   ├── Product Images
+│   ├── Product Info
+│   ├── Ratings & Reviews
+│   ├── Add to Cart Button
+│   ├── Add to Wishlist Button
+│   └── Similar Products
+│
+├── 🔐 AUTHENTICATION
+│   ├── 🔓 LOGIN PAGE (/login)
+│   │   ├── Email Input
+│   │   ├── Password Input
+│   │   ├── Login Button
+│   │   └── Sign Up Link
+│   │
+│   └── 📝 REGISTER PAGE (/register)
+│       ├── Email Input
+│       ├── Password Input
+│       ├── Name Input
+│       ├── Sign Up Button
+│       └── Login Link
+│
+├── ❤️ USER FEATURES (Logged In)
+│   ├── ❤️ WISHLIST (/wishlist)
+│   │   ├── Saved Products
+│   │   ├── Remove from Wishlist
+│   │   └── Add to Cart
+│   │
+│   ├── 🛒 CART (/cart)
+│   │   ├── Cart Items
+│   │   ├── Quantity Adjustment
+│   │   ├── Remove Items
+│   │   ├── Subtotal
+│   │   ├── Shipping
+│   │   ├── Tax
+│   │   ├── Total
+│   │   └── Checkout Button
+│   │
+│   └── 📦 ORDERS (/orders)
+│       ├── Order History
+│       ├── Order Details
+│       ├── Order Status
+│       └── Reorder Option
+│
+└── 👤 PROFILE (Logged In)
+    ├── Account Settings
+    ├── Address Management
+    ├── Preferences
+    └── Sign Out Button
+
+
+════════════════════════════════════════════════════════════════════
+📊 PRODUCT SHOWCASE
+════════════════════════════════════════════════════════════════════
+
+1️⃣  JUNU'S PREMIUM POLO SHIRT
+    📸 Image: polo-shirt.svg (Navy Blue)
+    💰 Price: ₹599 (Save ₹400)
+    ⭐ Rating: 4.6/5 (150 reviews)
+    📏 Sizes: S, M, L, XL, XXL
+    🎨 Colors: Navy, White, Black
+    📦 Stock: 75 items
+
+2️⃣  JUNU'S HERITAGE DENIM
+    📸 Image: denim.svg (Dark Blue)
+    💰 Price: ₹1,499 (Save ₹800)
+    ⭐ Rating: 4.7/5 (120 reviews)
+    📏 Sizes: 28-38
+    🎨 Colors: Dark Blue, Black, Light Blue
+    📦 Stock: 45 items
+
+3️⃣  JUNU'S FLORAL ELEGANCE DRESS
+    📸 Image: dress.svg (Pink)
+    💰 Price: ₹1,799 (Save ₹1,100)
+    ⭐ Rating: 4.8/5 (250 reviews)
+    📏 Sizes: XS, S, M, L, XL
+    🎨 Colors: Coral, Teal, Purple
+    📦 Stock: 35 items
+
+4️⃣  JUNU'S PERFORMANCE RUNNER
+    📸 Image: shoes.svg (Black)
+    💰 Price: ₹3,499 (Save ₹1,500)
+    ⭐ Rating: 4.9/5 (200 reviews)
+    📏 Sizes: 6-12
+    🎨 Colors: Black, White, Royal Blue, Red
+    📦 Stock: 50 items
+
+5️⃣  JUNU'S STATEMENT HANDBAG
+    📸 Image: handbag.svg (Brown)
+    💰 Price: ₹2,999 (Save ₹1,300)
+    ⭐ Rating: 4.9/5 (180 reviews)
+    📏 Sizes: One Size
+    🎨 Colors: Cognac, Black, Maroon, Cream
+    📦 Stock: 20 items
+
+6️⃣  JUNU'S KIDS ADVENTURE COLLECTION
+    📸 Image: kids-wear.svg (Rainbow)
+    💰 Price: ₹399 (Save ₹200)
+    ⭐ Rating: 4.7/5 (140 reviews)
+    📏 Sizes: XS, S, M, L
+    🎨 Colors: Rainbow, Blue, Green, Orange
+    📦 Stock: 80 items
+
+
+════════════════════════════════════════════════════════════════════
+🎯 USER JOURNEY FLOWS
+════════════════════════════════════════════════════════════════════
+
+NEW VISITOR JOURNEY:
+├─ Land on Home Page
+├─ View Featured Products
+├─ Browse Categories
+├─ Click "Shop Now" or specific category
+├─ See Product Grid
+├─ Search or filter products
+├─ Click product for details
+├─ See product images & info
+└─ Either: Login to buy OR Continue browsing
+
+
+CUSTOMER PURCHASE JOURNEY:
+├─ Browse Products
+├─ Add to Wishlist (save for later)
+├─ Add to Cart (ready to buy)
+├─ Review Cart
+├─ Proceed to Checkout
+├─ Enter shipping details
+├─ Select payment method
+├─ Complete purchase
+├─ View Order Confirmation
+└─ Track Order Status
+
+
+RETURNING CUSTOMER JOURNEY:
+├─ Click Login
+├─ Enter demo@junusworld.com / demo123
+├─ Session restored
+├─ View Wishlist (saved items)
+├─ View previous orders
+├─ Make new purchases
+└─ Quick reorder from history
+
+
+════════════════════════════════════════════════════════════════════
+🔑 DEMO ACCOUNTS & TESTING
+════════════════════════════════════════════════════════════════════
+
+ACCOUNT 1: DEMO USER
+├─ Email: demo@junusworld.com
+├─ Password: demo123
+├─ Name: Demo User
+└─ Use for: General testing
+
+ACCOUNT 2: TEST USER
+├─ Email: test@junusworld.com
+├─ Password: demo123
+├─ Name: Test User
+└─ Use: Wishlist/cart testing
+
+CREATE YOUR OWN:
+├─ Go to: /register
+├─ Enter unique email
+├─ Create password (6+ chars)
+├─ Add your name
+└─ Sign up & login
+
+
+════════════════════════════════════════════════════════════════════
+📱 RESPONSIVE BREAKPOINTS
+════════════════════════════════════════════════════════════════════
+
+MOBILE (< 768px)
+├─ 1 column product grid
+├─ Full-width layout
+├─ Collapsed menu
+├─ Touch-optimized buttons
+└─ Example: iPhone, small tablets
+
+TABLET (768px - 1024px)
+├─ 2-3 column product grid
+├─ Balanced layout
+├─ Visible menu
+├─ Medium-sized buttons
+└─ Example: iPad, large tablets
+
+DESKTOP (> 1024px)
+├─ 3-4 column product grid
+├─ Full features visible
+├─ Expanded menu
+├─ Larger UI elements
+└─ Example: Desktop, laptop
+
+
+════════════════════════════════════════════════════════════════════
+🎨 DESIGN ELEMENTS
+════════════════════════════════════════════════════════════════════
+
+COLOR PALETTE:
+├─ Primary Gradient: Purple (#6366f1) → Pink (#ec4899)
+├─ Background: White (#ffffff)
+├─ Secondary: Light Gray (#f3f4f6)
+├─ Text: Dark Gray (#1f2937)
+├─ Accent Green: #22c55e (stock indicator)
+└─ Accent Red: #ef4444 (discount badge)
+
+TYPOGRAPHY:
+├─ Headings: Bold, sans-serif, 2xl-5xl
+├─ Body: Regular, sans-serif, sm-base
+├─ Emphasis: Semibold, 600-700 weight
+└─ Brand: Inter font family
+
+SPACING SCALE:
+├─ Container width: 1200px max
+├─ Grid gap: 6px (products)
+├─ Section padding: 80-100px vertical
+├─ Card padding: 20px internal
+└─ Button padding: 10px-12px
+
+
+════════════════════════════════════════════════════════════════════
+⚙️ TECHNICAL ARCHITECTURE
+════════════════════════════════════════════════════════════════════
+
+FRONTEND:
+├─ Framework: Next.js 14.2.35
+├─ UI: React 18.3
+├─ Styling: Tailwind CSS 3.4
+├─ Icons: Lucide React
+└─ Images: SVG format
+
+BACKEND:
+├─ API: Next.js API Routes
+├─ Auth: NextAuth.js 4.24
+├─ Sessions: JWT tokens
+└─ Database: In-memory (demo)
+
+AUTHENTICATION:
+├─ Provider: Credentials
+├─ Storage: In-memory (session)
+├─ Security: Password hashing (bcryptjs)
+├─ Sessions: JWT-based
+└─ Routes: Protected with middleware
+
+DATA:
+├─ Products: In-memory array
+├─ Users: Demo auth system
+├─ Cart: Session-based
+├─ Wishlist: Session-based
+└─ Orders: Session-based
+
+
+════════════════════════════════════════════════════════════════════
+✨ KEY FEATURES AT A GLANCE
+════════════════════════════════════════════════════════════════════
+
+USER EXPERIENCE:
+✓ Intuitive navigation
+✓ Fast page loads
+✓ Smooth animations
+✓ Responsive design
+✓ Mobile-first approach
+✓ Accessibility features
+✓ Error handling
+✓ Loading states
+
+PRODUCT MANAGEMENT:
+✓ Product showcase
+✓ Image display
+✓ Rating system
+✓ Stock tracking
+✓ Discount display
+✓ Size/color options
+✓ Product search
+✓ Category filtering
+
+SHOPPING FEATURES:
+✓ Product browsing
+✓ Add to cart
+✓ Add to wishlist
+✓ Cart management
+✓ Quantity control
+✓ Price calculation
+✓ Checkout process
+✓ Order history
+
+SECURITY:
+✓ Password hashing
+✓ Session protection
+✓ Credential validation
+✓ Protected routes
+✓ User isolation
+✓ Error messages
+
+
+════════════════════════════════════════════════════════════════════
+🚀 QUICK START CHECKLIST
+════════════════════════════════════════════════════════════════════
+
+BEFORE LAUNCHING:
+✓ Read: START_HERE.txt
+✓ Note down demo credentials
+✓ Open: http://localhost:3001
+✓ Verify: Server running on 3001
+
+FIRST TEST:
+✓ Visit home page
+✓ View featured products
+✓ Browse categories
+✓ Try login with demo account
+✓ Add product to wishlist
+✓ Add product to cart
+
+FULL TESTING:
+✓ Create new account
+✓ Test search functionality
+✓ Filter by category
+✓ Test responsive design
+✓ Try mobile view
+✓ Verify all links work
+
+VERIFICATION:
+✓ No console errors
+✓ All images loading
+✓ Animations smooth
+✓ Buttons responsive
+✓ Forms working
+✓ Session persisting
+
+
+════════════════════════════════════════════════════════════════════
+
+Ready to explore? 🚀
+
+🌐 Visit: http://localhost:3001
+🔐 Demo: demo@junusworld.com / demo123
+📚 Docs: START_HERE.txt
+
+Happy Shopping! 🛍️✨
+
+════════════════════════════════════════════════════════════════════
